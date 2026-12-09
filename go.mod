@@ -1,3 +1,3 @@
-module merkle
+module github.com/hridambasu/merkle-tree-go
 
-go 1.22.2
+go 1.22
