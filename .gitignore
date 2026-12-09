@@ -1,0 +1,13 @@
+# Build output
+/bin/
+/merkle
+
+# Test and profiling output
+*.test
+*.out
+*.prof
+
+# Editors and OS files
+.idea/
+.vscode/
+.DS_Store
